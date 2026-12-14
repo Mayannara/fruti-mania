@@ -1,6 +1,6 @@
 # FrutiMania – Máquina Estatística
 
-Interface do simulador acadêmico do Trabalho I de Probabilidade e Estatística I (IFES – Campus Serra). É uma máquina de rolos didática, com regras públicas e **somente créditos fictícios**: 5 símbolos, só a linha central paga, aposta de 1 crédito e RTP de 84% na tabela base.
+Interface do simulador acadêmico do Trabalho de Probabilidade e Estatística I (IFES – Campus Serra). É uma máquina de rolos didática, com regras públicas e **somente créditos fictícios**: 5 símbolos, só a linha central paga, aposta de 1 crédito e RTP de 84% na tabela base.
 
 ## Estrutura
 
